@@ -1,0 +1,80 @@
+{
+  "collection": "BoJack Horseman",
+  "category": "Netflix",
+  "source": "Fusion Profile Avatars",
+  "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Bojack%20Horseman/pack.json",
+  "license": "No redistribution license or permission found in the source repository; reference-only, not republished.",
+  "redistribution": "reference-only",
+  "avatars": [
+    {
+      "id": "bojack-horseman-bojack-horseman",
+      "name": "BoJack Horseman",
+      "character": "BoJack Horseman",
+      "show": "BoJack Horseman",
+      "category": "Netflix",
+      "image": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Bojack%20Horseman/Bojack%20Horseman.PNG",
+      "source": "Fusion Profile Avatars",
+      "license": "No redistribution license or permission found in the source repository; reference-only, not republished.",
+      "originalId": "Bojack Horseman",
+      "sourceUrl": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/main/Bojack%20Horseman/Bojack%20Horseman.PNG",
+      "sourceAssetPath": "Bojack Horseman/Bojack Horseman.PNG",
+      "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Bojack%20Horseman/pack.json"
+    },
+    {
+      "id": "bojack-horseman-diane-nguyen",
+      "name": "Diane Nguyen",
+      "character": "Diane Nguyen",
+      "show": "BoJack Horseman",
+      "category": "Netflix",
+      "image": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Bojack%20Horseman/Diane%20Nguyen.PNG",
+      "source": "Fusion Profile Avatars",
+      "license": "No redistribution license or permission found in the source repository; reference-only, not republished.",
+      "originalId": "Diane Nguyen",
+      "sourceUrl": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/main/Bojack%20Horseman/Diane%20Nguyen.PNG",
+      "sourceAssetPath": "Bojack Horseman/Diane Nguyen.PNG",
+      "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Bojack%20Horseman/pack.json"
+    },
+    {
+      "id": "bojack-horseman-mr-peanutbutter",
+      "name": "Mr. PeanutButter",
+      "character": "Mr. PeanutButter",
+      "show": "BoJack Horseman",
+      "category": "Netflix",
+      "image": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Bojack%20Horseman/Mr.%20PeanutButter.PNG",
+      "source": "Fusion Profile Avatars",
+      "license": "No redistribution license or permission found in the source repository; reference-only, not republished.",
+      "originalId": "Mr. PeanutButter",
+      "sourceUrl": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/main/Bojack%20Horseman/Mr.%20PeanutButter.PNG",
+      "sourceAssetPath": "Bojack Horseman/Mr. PeanutButter.PNG",
+      "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Bojack%20Horseman/pack.json"
+    },
+    {
+      "id": "bojack-horseman-princess-carolyn",
+      "name": "Princess Carolyn",
+      "character": "Princess Carolyn",
+      "show": "BoJack Horseman",
+      "category": "Netflix",
+      "image": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Bojack%20Horseman/Princess%20Carolyn.PNG",
+      "source": "Fusion Profile Avatars",
+      "license": "No redistribution license or permission found in the source repository; reference-only, not republished.",
+      "originalId": "Princess Carolyn",
+      "sourceUrl": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/main/Bojack%20Horseman/Princess%20Carolyn.PNG",
+      "sourceAssetPath": "Bojack Horseman/Princess Carolyn.PNG",
+      "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Bojack%20Horseman/pack.json"
+    },
+    {
+      "id": "bojack-horseman-todd-chavez",
+      "name": "Todd Chavez",
+      "character": "Todd Chavez",
+      "show": "BoJack Horseman",
+      "category": "Netflix",
+      "image": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Bojack%20Horseman/Todd%20Chavez.PNG",
+      "source": "Fusion Profile Avatars",
+      "license": "No redistribution license or permission found in the source repository; reference-only, not republished.",
+      "originalId": "Todd Chavez",
+      "sourceUrl": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/main/Bojack%20Horseman/Todd%20Chavez.PNG",
+      "sourceAssetPath": "Bojack Horseman/Todd Chavez.PNG",
+      "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Bojack%20Horseman/pack.json"
+    }
+  ]
+}

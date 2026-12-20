@@ -1,0 +1,24 @@
+{
+  "collection": "Avatar",
+  "category": "Disney Plus",
+  "source": "Fusion Profile Avatars",
+  "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/Avatar/pack.json",
+  "license": "No redistribution license or permission found in the source repository; reference-only, not republished.",
+  "redistribution": "reference-only",
+  "avatars": [
+    {
+      "id": "avatar-neytiri",
+      "name": "Neytiri",
+      "character": "Neytiri",
+      "show": "Avatar",
+      "category": "Disney Plus",
+      "image": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/Avatar/Neytiri.PNG",
+      "source": "Fusion Profile Avatars",
+      "license": "No redistribution license or permission found in the source repository; reference-only, not republished.",
+      "originalId": "Neytiri",
+      "sourceUrl": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/main/Disney%2B/Avatar/Neytiri.PNG",
+      "sourceAssetPath": "Disney+/Avatar/Neytiri.PNG",
+      "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/Avatar/pack.json"
+    }
+  ]
+}

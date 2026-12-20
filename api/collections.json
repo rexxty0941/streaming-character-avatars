@@ -1,0 +1,378 @@
+[
+  {
+    "slug": "crunchyroll-attack-on-titan",
+    "name": "Attack On Titan",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Attack%20On%20Titan/pack.json",
+    "avatarCount": 10
+  },
+  {
+    "slug": "netflix-avatar-the-last-airbender",
+    "name": "Avatar: The Last Airbender",
+    "category": "Netflix",
+    "categorySlug": "netflix",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Avatar%3A%20The%20Last%20Airbender/pack.json",
+    "avatarCount": 12
+  },
+  {
+    "slug": "netflix-big-mouth",
+    "name": "Big Mouth",
+    "category": "Netflix",
+    "categorySlug": "netflix",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Big%20Mouth/pack.json",
+    "avatarCount": 9
+  },
+  {
+    "slug": "netflix-black-mirror",
+    "name": "Black Mirror",
+    "category": "Netflix",
+    "categorySlug": "netflix",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Black%20Mirror/pack.json",
+    "avatarCount": 7
+  },
+  {
+    "slug": "crunchyroll-bleach",
+    "name": "Bleach",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Bleach/pack.json",
+    "avatarCount": 6
+  },
+  {
+    "slug": "netflix-bojack-horseman",
+    "name": "BoJack Horseman",
+    "category": "Netflix",
+    "categorySlug": "netflix",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Bojack%20Horseman/pack.json",
+    "avatarCount": 5
+  },
+  {
+    "slug": "crunchyroll-chainsaw-man",
+    "name": "Chainsaw Man",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Chainsaw%20Man/pack.json",
+    "avatarCount": 9
+  },
+  {
+    "slug": "crunchyroll-crunchyroll-classic-collection",
+    "name": "Crunchyroll Classic Collection",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Crunchyroll%20Classic%20Collection/pack.json",
+    "avatarCount": 9
+  },
+  {
+    "slug": "netflix-cyberpunk-edgerunners",
+    "name": "Cyberpunk Edgerunners",
+    "category": "Netflix",
+    "categorySlug": "netflix",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Cyberpunk%20Edgerunners/pack.json",
+    "avatarCount": 10
+  },
+  {
+    "slug": "crunchyroll-death-note",
+    "name": "Death Note",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Death%20Note/pack.json",
+    "avatarCount": 8
+  },
+  {
+    "slug": "disney-plus-animation",
+    "name": "Animation",
+    "category": "Disney Plus",
+    "categorySlug": "disney-plus",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/Animation/pack.json",
+    "avatarCount": 42
+  },
+  {
+    "slug": "disney-plus-avatar",
+    "name": "Avatar",
+    "category": "Disney Plus",
+    "categorySlug": "disney-plus",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/Avatar/pack.json",
+    "avatarCount": 1
+  },
+  {
+    "slug": "disney-plus-classics",
+    "name": "Classics",
+    "category": "Disney Plus",
+    "categorySlug": "disney-plus",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/Classics/pack.json",
+    "avatarCount": 44
+  },
+  {
+    "slug": "disney-plus-kids",
+    "name": "Kids",
+    "category": "Disney Plus",
+    "categorySlug": "disney-plus",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/Kids/pack.json",
+    "avatarCount": 12
+  },
+  {
+    "slug": "disney-plus-marvel",
+    "name": "Marvel",
+    "category": "Disney Plus",
+    "categorySlug": "disney-plus",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/Marvel/pack.json",
+    "avatarCount": 26
+  },
+  {
+    "slug": "disney-plus-muppets",
+    "name": "Muppets",
+    "category": "Disney Plus",
+    "categorySlug": "disney-plus",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/Muppets/pack.json",
+    "avatarCount": 10
+  },
+  {
+    "slug": "disney-plus-natgeo",
+    "name": "NatGeo",
+    "category": "Disney Plus",
+    "categorySlug": "disney-plus",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/NatGeo/pack.json",
+    "avatarCount": 7
+  },
+  {
+    "slug": "disney-plus-pixar",
+    "name": "Pixar",
+    "category": "Disney Plus",
+    "categorySlug": "disney-plus",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/Pixar/pack.json",
+    "avatarCount": 41
+  },
+  {
+    "slug": "disney-plus-the-simpsons",
+    "name": "The Simpsons",
+    "category": "Disney Plus",
+    "categorySlug": "disney-plus",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/Simpsons/pack.json",
+    "avatarCount": 8
+  },
+  {
+    "slug": "disney-plus-star-wars",
+    "name": "Star Wars",
+    "category": "Disney Plus",
+    "categorySlug": "disney-plus",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/Star%20Wars/pack.json",
+    "avatarCount": 25
+  },
+  {
+    "slug": "disney-plus-tv",
+    "name": "TV",
+    "category": "Disney Plus",
+    "categorySlug": "disney-plus",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/TV/pack.json",
+    "avatarCount": 28
+  },
+  {
+    "slug": "disney-plus-x-men",
+    "name": "X-Men",
+    "category": "Disney Plus",
+    "categorySlug": "disney-plus",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Disney%2B/X-Men/pack.json",
+    "avatarCount": 10
+  },
+  {
+    "slug": "crunchyroll-dragon-ball-daima",
+    "name": "Dragon Ball DAIMA",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Dragon%20Ball%20DAIMA/json.pack",
+    "avatarCount": 8
+  },
+  {
+    "slug": "prime-video-fallout",
+    "name": "Fallout",
+    "category": "Prime Video",
+    "categorySlug": "prime-video",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Fallout/pack.json",
+    "avatarCount": 26
+  },
+  {
+    "slug": "crunchyroll-frieren-beyond-journey-s-end",
+    "name": "Frieren Beyond Journey's End",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Frieren%20Beyond%20Journeys%20End/json.pack",
+    "avatarCount": 13
+  },
+  {
+    "slug": "crunchyroll-gachiakuta",
+    "name": "Gachiakuta",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Gachiakuta/pack.json",
+    "avatarCount": 8
+  },
+  {
+    "slug": "hbo-max-harry-potter",
+    "name": "Harry Potter",
+    "category": "HBO Max",
+    "categorySlug": "hbo-max",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Harry%20Potter/pack.json",
+    "avatarCount": 14
+  },
+  {
+    "slug": "prime-video-hazbin-hotel",
+    "name": "Hazbin Hotel",
+    "category": "Prime Video",
+    "categorySlug": "prime-video",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Hazbin%20Hotel/pack.json",
+    "avatarCount": 13
+  },
+  {
+    "slug": "crunchyroll-hell-s-paradise",
+    "name": "Hell's Paradise",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Hells%20Paradise/pack.json",
+    "avatarCount": 17
+  },
+  {
+    "slug": "crunchyroll-hunter-x-hunter",
+    "name": "Hunter X Hunter",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Hunter%20X%20Hunter/pack.json",
+    "avatarCount": 7
+  },
+  {
+    "slug": "prime-video-invincible",
+    "name": "Invincible",
+    "category": "Prime Video",
+    "categorySlug": "prime-video",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Invincible/pack.json",
+    "avatarCount": 10
+  },
+  {
+    "slug": "crunchyroll-jujutsu-kaisen",
+    "name": "Jujutsu Kaisen",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Jujutsu%20Kaisen/pack.json",
+    "avatarCount": 5
+  },
+  {
+    "slug": "disney-plus-king-of-the-hill",
+    "name": "King Of The Hill",
+    "category": "Disney Plus",
+    "categorySlug": "disney-plus",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/King%20Of%20The%20Hill/pack.json",
+    "avatarCount": 8
+  },
+  {
+    "slug": "crunchyroll-naruto",
+    "name": "Naruto",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Naruto/pack.json",
+    "avatarCount": 10
+  },
+  {
+    "slug": "crunchyroll-one-piece",
+    "name": "One Piece",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/One%20Piece/pack.json",
+    "avatarCount": 62
+  },
+  {
+    "slug": "hbo-max-rick-and-morty",
+    "name": "Rick And Morty",
+    "category": "HBO Max",
+    "categorySlug": "hbo-max",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Rick%20And%20Morty/pack.json",
+    "avatarCount": 7
+  },
+  {
+    "slug": "disney-plus-snoopy",
+    "name": "Snoopy",
+    "category": "Disney Plus",
+    "categorySlug": "disney-plus",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Snoopy/pack.json",
+    "avatarCount": 7
+  },
+  {
+    "slug": "crunchyroll-solo-leveling-s1",
+    "name": "Solo Leveling S1",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Solo%20Leveling%20S1/json.pack",
+    "avatarCount": 8
+  },
+  {
+    "slug": "crunchyroll-solo-leveling-s2",
+    "name": "Solo Leveling S2",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Solo%20Leveling%20S2/pack.json",
+    "avatarCount": 5
+  },
+  {
+    "slug": "crunchyroll-soul-eater",
+    "name": "Soul Eater",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Soul%20Eater/pack.json",
+    "avatarCount": 11
+  },
+  {
+    "slug": "netflix-squid-game",
+    "name": "Squid Game",
+    "category": "Netflix",
+    "categorySlug": "netflix",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Squid%20Game/pack.json",
+    "avatarCount": 17
+  },
+  {
+    "slug": "netflix-stranger-things",
+    "name": "Stranger Things",
+    "category": "Netflix",
+    "categorySlug": "netflix",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Stranger%20Things/pack.json",
+    "avatarCount": 16
+  },
+  {
+    "slug": "prime-video-the-boys",
+    "name": "The Boys",
+    "category": "Prime Video",
+    "categorySlug": "prime-video",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/The%20Boys/pack.json",
+    "avatarCount": 14
+  },
+  {
+    "slug": "prime-video-the-classics",
+    "name": "The Classics",
+    "category": "Prime Video",
+    "categorySlug": "prime-video",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/The%20Classics/pack.json",
+    "avatarCount": 10
+  },
+  {
+    "slug": "prime-video-the-mighty-nein",
+    "name": "The Mighty Nein",
+    "category": "Prime Video",
+    "categorySlug": "prime-video",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/The%20Mighty%20Nein/pack.json",
+    "avatarCount": 9
+  },
+  {
+    "slug": "netflix-voltron-legendary-defender",
+    "name": "Voltron Legendary Defender",
+    "category": "Netflix",
+    "categorySlug": "netflix",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Voltron%20Legendary%20Defender/pack.json",
+    "avatarCount": 9
+  },
+  {
+    "slug": "crunchyroll-witch-hat-atelier",
+    "name": "Witch Hat Atelier",
+    "category": "Crunchyroll",
+    "categorySlug": "crunchyroll",
+    "sourcePack": "https://raw.githubusercontent.com/eueueue292/Fusion-Profile-Avatars/d45287304717a441095003633a6643d6bae66289/Witch%20Hat%20Atelier/pack.json",
+    "avatarCount": 6
+  }
+]

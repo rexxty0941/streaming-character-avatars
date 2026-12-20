@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Netflix",
+    "slug": "netflix",
+    "collectionCount": 8,
+    "avatarCount": 85
+  },
+  {
+    "name": "Disney Plus",
+    "slug": "disney-plus",
+    "collectionCount": 14,
+    "avatarCount": 269
+  },
+  {
+    "name": "Prime Video",
+    "slug": "prime-video",
+    "collectionCount": 6,
+    "avatarCount": 82
+  },
+  {
+    "name": "Crunchyroll",
+    "slug": "crunchyroll",
+    "collectionCount": 17,
+    "avatarCount": 202
+  },
+  {
+    "name": "HBO Max",
+    "slug": "hbo-max",
+    "collectionCount": 2,
+    "avatarCount": 21
+  }
+]
